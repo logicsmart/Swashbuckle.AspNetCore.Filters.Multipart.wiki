@@ -8,7 +8,8 @@ The MultipartRequest attributes `Type `parameter specifies what multipart conten
 [MultipartRequest(Type = MultipartRequestAttribute.MultiPartType.Mixed | MultipartRequestAttribute.MultiPartType.FormData | MultipartRequestAttribute.MultiPartType.Related)]
 ```
 #### Swagger UI Behavior
-The types chosen, via the MultiPartRequest attribute cause the swagger ui to present the corresponding mime type(s) for selection:
+The types chosen, via the MultiPartRequest attribute cause the swagger ui to present the corresponding mime type(s) for selection:  
+
 ![image](https://user-images.githubusercontent.com/28133437/193339631-4dcbfe48-d46c-418d-a422-7401abc545d1.png)
 
 #### Swagger Http Request
